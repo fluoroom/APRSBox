@@ -160,7 +160,8 @@
 .map-advanced-filters-body {
     position: absolute;
     top: 100%;
-    left: 0;
+    left: auto;
+    right: 0;
     z-index: 500;
     margin-top: 0.3rem;
     padding: 0.55rem 0.75rem;
@@ -173,6 +174,17 @@
     align-items: flex-end;
     gap: 0.75rem;
     white-space: nowrap;
+    max-width: calc(100vw - 2rem);
+    overflow-x: auto;
+}
+
+@media (max-width: 900px) {
+    .map-advanced-filters-body {
+        left: 0;
+        right: auto;
+        flex-wrap: wrap;
+        white-space: normal;
+    }
 }
 
 .map-filter-row {
