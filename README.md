@@ -17,7 +17,7 @@ The project is no longer "GUI only". It already includes a working SQLite-backed
 > If you are upgrading an existing installation, read
 > [Fork Status and Upgrade Notes](#fork-status-and-upgrade-notes) first.
 
-<img width="1702" height="1147" alt="APRSBox" src="https://github.com/user-attachments/assets/cfa35f80-3db4-4601-af37-ad8fb9f1f4ce" />
+<img width="1600" alt="APRSBox map with APRS path tracing and station markers" src="screenshots/map-path.png" />
 
 ## Fork Features
 
@@ -28,6 +28,15 @@ The project is no longer "GUI only". It already includes a working SQLite-backed
 - **Per-station messages** — separate inboxes, conversations and unread counters for each station.
 - **Backups and migration** — station data is included in configuration backups, and v1 backups can be imported (see the current limitations below).
 - **Runtime reliability** — the core process reloads Packet Routing configuration on interface and flow changes, and the outbound worker survives transient errors instead of stopping.
+
+## Screenshots
+
+| | |
+| --- | --- |
+| [![Traffic monitor with per-interface APRS-IS status](screenshots/traffic.png)](screenshots/traffic.png) | [![Multiple station identities](screenshots/my-stations.png)](screenshots/my-stations.png) |
+| [![Per-station beacon and status configuration](screenshots/station-detail.png)](screenshots/station-detail.png) | [![APRS-IS interface with station assignment](screenshots/interfaces-aprsis.png)](screenshots/interfaces-aprsis.png) |
+| [![Per-station message inbox](screenshots/messages.png)](screenshots/messages.png) | [![Map advanced filters](screenshots/map-filters.png)](screenshots/map-filters.png) |
+| [![Packet Routing flows](screenshots/packet-routing.png)](screenshots/packet-routing.png) | [![Station-aware Local TX flow](screenshots/packet-routing-flow.png)](screenshots/packet-routing-flow.png) |
 
 ## Fork Status and Upgrade Notes
 
